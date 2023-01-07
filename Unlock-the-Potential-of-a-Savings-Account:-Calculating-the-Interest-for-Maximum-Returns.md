@@ -5,7 +5,7 @@ For example, if you deposit $1,000 in a savings account that pays 2% interest pe
 
 ![](https://bankofmaharashtra.in/writereaddata/loans/img/sdaccount.jpg)
 
-### What Is a Savings Account?
+
 A savings account is a financial instrument offered by banks that allows you to park your money, earning you interest in the process. This is a preferable option over keeping your money under your mattress, as it provides you with security and peace of mind.
 The interest rates on a savings account vary from bank to bank, so it's important to do your research and find an institution that offers competitive rates. Additionally, some banks allow you to open a  with little or no money, making it a great option for those just starting out with their finances.
 ### Benefits of Having a Savings Account
